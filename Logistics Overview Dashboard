@@ -1,0 +1,48 @@
+ Logistics Overview Dashboard
+This Power BI dashboard provides a high-level analytical view of logistics operations, designed to support data-driven decision-making across supply chain and inventory management functions.
+
+📊 Purpose
+The dashboard centralizes key logistics metrics to help stakeholders monitor performance, identify exceptions, and optimize operational flow. It is tailored for business intelligence teams, warehouse managers, and logistics coordinators seeking real-time insights.
+
+🔍 Key Features
+Number of Cargoes: Tracks total cargo shipments within selected fiscal periods.
+
+Stock Inward Overview: Summarizes inbound inventory volumes and trends.
+
+Stock Inward Exceptions: Flags discrepancies in received stock for quick resolution.
+
+Duplication of Logistic Map: Detects duplicated routes or misrouted cargoes to reduce inefficiencies.
+
+📅 Filters
+Fiscal Year
+
+Month
+
+These filters allow users to drill down into specific timeframes for targeted analysis.
+
+ Report Pages
+Introduction: Overview and navigation guide.
+
+Logistics Map: Visual representation of cargo routes.
+
+Cargo and Inward Exceptions: Exception tracking and resolution insights.
+
+Stock Inward Overview: Inventory intake metrics.
+
+Duplication of Logistic Map: Route validation and anomaly detection.
+
+ Tech Stack
+Power BI Desktop
+
+DAX & M Query
+
+SQL-based data source integration
+
+ Value Proposition
+This dashboard empowers teams to:
+
+Improve stock accuracy and reduce exceptions.
+
+Optimize cargo routing and logistics planning.
+
+Enhance transparency across supply chain operations.
